@@ -24,7 +24,7 @@
     "@types/node": "^20",
     "@vitest/coverage-v8": "^4.1.9",
     "fast-check": "^3.23.0",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^4.1.9"
   }

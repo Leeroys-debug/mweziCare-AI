@@ -19,9 +19,9 @@
     "@mwezicare/db": "workspace:*",
     "@mwezicare/rules-engine": "workspace:*",
     "@mwezicare/validation": "workspace:*",
-    "ai": "^7.0.148",
-    "@ai-sdk/gateway": "^4.0.121",
-    "@ai-sdk/google": "^4.0.104",
+    "ai": "^7.1.5",
+    "@ai-sdk/gateway": "^4.0.167",
+    "@ai-sdk/google": "^4.0.139",
     "drizzle-orm": "^0.45.4",
     "zod": "^3.24.0"
   },
@@ -30,7 +30,7 @@
     "@mwezicare/eslint-config": "workspace:*",
     "@types/node": "^20",
     "dotenv": "^16.4.7",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^4.1.9"
   }
